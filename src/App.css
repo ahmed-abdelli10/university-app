@@ -2,7 +2,9 @@ input {
   padding: 8px;
   margin: 10px;
 }
-
+a {
+  margin: 5px;
+}
 button {
   cursor: pointer;
   margin: 5px;

@@ -1,0 +1,32 @@
+export const initialEtudiants = [
+  {
+    id: 1,
+    nom: "ahmed",
+    email: "ahmed@gmail.com",
+    tel: "12345678",
+    filiere: "glsi",
+    annee: "3eme",
+    groupe: "b",
+    ville: "sfax",
+  },
+  {
+    id: 2,
+    nom: "eya",
+    email: "eya@gmail.com",
+    tel: "12345678",
+    filiere: "glsi",
+    annee: "3eme",
+    groupe: "b",
+    ville: "sfax",
+  },
+  {
+    id: 3,
+    nom: "moncef",
+    email: "moncef@gmail.com",
+    tel: "12345678",
+    filiere: "lcs",
+    annee: "1ere",
+    groupe: "c",
+    ville: "bizerte",
+  },
+];

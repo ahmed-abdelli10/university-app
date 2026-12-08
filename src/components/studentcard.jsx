@@ -1,5 +1,6 @@
 import { useState } from "react";
 import image from "../assets/images.jpg";
+import { Link } from "react-router-dom";
 
 function Studentcard(props) {
   const [coordonneesVisibles, setCoordonneesVisibles] = useState(false);
@@ -17,6 +18,8 @@ function Studentcard(props) {
       <div>
         <h1>fiche etudiant</h1>
       </div>
+
+      <Link to={`/etudiants/${props.id}`}>Détails</Link>
 
       <div className="x">
         Nom Prénom: {props.nom} <br />

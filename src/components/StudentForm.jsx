@@ -127,7 +127,7 @@ function StudentForm({
         onChange={(e) => setFiliere(e.target.value)}
       >
         <option value="glsi">GLSI</option>
-        <option value="lcs">LCS</option>
+        <option value="iot">Iot</option>
       </select>
 
       <label htmlFor="annee">Année d'étude</label>
